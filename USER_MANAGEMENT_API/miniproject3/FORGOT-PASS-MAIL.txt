@@ -1,0 +1,10 @@
+hi {FULLNAME},<br/>
+<br/>
+please find your password below<br/>
+<br/>
+password:{PASSWORD}</br>
+<br/>
+
+thanks,<br/>
+<br/>
+AdminTeam

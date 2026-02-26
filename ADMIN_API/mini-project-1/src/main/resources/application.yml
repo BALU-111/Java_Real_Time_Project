@@ -1,0 +1,17 @@
+ spring:
+  datasource:
+   url: jdbc:h2:mem:testdb
+   driver-Class-Name: org.h2.Driver
+   username: balaji
+   password: balaji
+ 
+ plan-api:
+  messages:
+   planSaveSuccess: plan saved successfully
+   plansavefail: plan save failed
+   planupdatesucc: plan updated successfully
+   planupdatefail: plan update failed
+   plandeletesucc: plan deleted successfully
+   plandeletefail: plan delete failed
+   planstatuschange: plan status chnged successfully
+   planstatuschangefail: plan status change failed

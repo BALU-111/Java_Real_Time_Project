@@ -1,0 +1,11 @@
+hi {FULLNAME}<br/>
+<br/>
+your temoparary password is below here<br/>
+<br/>
+temporary password:{TEMP-PASS}<br/>
+<br/>
+<a href="{URL}">click here to change your password</a><br/>
+</br>
+thanks<br/>
+<br/>
+Admin Team

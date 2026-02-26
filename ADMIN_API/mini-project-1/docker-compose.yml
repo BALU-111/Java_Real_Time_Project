@@ -1,0 +1,20 @@
+version: "3"
+services:
+ applications:
+   image: sbapp
+   networks: ashokit-network
+   ports: "8080:8080"
+   depends_on: mysqldb
+ mysqldb:
+  image: mysql:5.7
+  networks: ashokit-network
+  environment:
+   -  MYSQL_ROOT_PASSWORD: root
+   -  MYSQL_DATABASE: report
+  volumes:
+   -  app_data:/var/lib/mysql
+
+networks:
+ ashokit-network:
+volumes:
+ app_data:     
